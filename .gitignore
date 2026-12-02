@@ -52,3 +52,9 @@ app.*.map.json
 *.keystore
 key.properties
 .env
+
+# Kit AI agent (lokal saja)
+.claude/
+CLAUDE.md
+AGENTS.md
+docs/
